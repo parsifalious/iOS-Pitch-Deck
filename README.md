@@ -114,10 +114,8 @@ Time estimates and difficulty levels are user-defined.
 - Multilingual support.
 
  Team Contributions
-
-Team Member | Role | Contribution |
-ALI.         LEGEND 
-Chat Gpt.    
+ Ali G
+ ChatGpt
 
 ChatGPT was utilized to help develop prototypes, generate code, document, and provide technical explanations.(Helped with Vibecoding the Website)
 
